@@ -8,5 +8,7 @@ jobs:
      env:
       app_name: swamy
      steps:
-       - name: env passing
-         run: echo "this is $app_name"
+      - name: env passing
+        env:
+         app_name: lokesh
+        run: echo "this is $app_name"
