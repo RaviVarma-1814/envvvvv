@@ -4,7 +4,9 @@ env:
  app_name: ravi
 jobs:
   jobname:
-    runs-on: ubuntu-latest
+     runs-on: ubuntu-latest
+     env:
+      app_name: swamy
     steps:
-      - name: env passing
-        run: echo "this is $app_name"
+       - name: env passing
+         run: echo "this is $app_name"
