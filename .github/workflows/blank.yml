@@ -1,0 +1,10 @@
+name: envv
+on: workflow_dispatch
+env:
+ app_name: ravi
+jobs:
+  jobname:
+    runs-on: ubuntu-latest
+    steps:
+      - name: env passing
+        run: echo "this is $app_name"
