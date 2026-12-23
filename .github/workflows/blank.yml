@@ -7,6 +7,6 @@ jobs:
      runs-on: ubuntu-latest
      env:
       app_name: swamy
-    steps:
+     steps:
        - name: env passing
          run: echo "this is $app_name"
